@@ -1,5 +1,7 @@
 ## Joining the Server
 Connect to GeoEarthMC by adding `play.geoearth.net` to your list of Minecraft servers.
+**Links:**
+Discord: https://discord.gg/dHjM9wU
 
 ## On the Server
 When you first join GeoEarthMC, you randomly spawn somewhere on a map of Earth. You can easily locate your position by visiting map.geoearth.net
