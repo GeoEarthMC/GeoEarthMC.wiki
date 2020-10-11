@@ -1,6 +1,6 @@
 ## Joining the Server
 Connect to GeoEarthMC by adding `play.geoearth.net` to your list of Minecraft servers.
-**Links:**
+### **Links:**
 Discord: https://discord.gg/dHjM9wU
 
 ## On the Server
